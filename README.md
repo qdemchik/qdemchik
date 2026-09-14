@@ -10,7 +10,7 @@
 
 ###  About Me
 
-Ux/Ui Designer, Ml developer, Fullstack developer,  2nd year Artificial Intelligence System Engineering student
+2nd year Artificial Intelligence System Engineering student
 
 ###  Tech Stack
 
