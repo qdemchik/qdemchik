@@ -1,53 +1,23 @@
-<p align="center">
-  <a href="https://github.com/qdemchik">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=9ec6ff&fontSize=54&height=90&width=570&text=Hello!%20I'm%20Anna" alt="Hello! I&#39;m Anna" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=430&height=44&lines=%D0%9E%D0%B2%D1%87%D0%B8%D0%BD%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%90%D0%BD%D0%BD%D0%B0%20%D0%92%D0%B0%D0%B4%D0%B8%D0%BC%D0%BE%D0%B2%D0%BD%D0%B0" alt="Typing headlines" />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Anna qdemchik"></picture>
 
-###  About Me
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="42.380%" alt=""></picture><a href="https://t.me/qdemchik"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="7.619%" alt="telegram"></picture></a><a href="a.ovchinnikova10@yandex.ru"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="7.619%" alt="mail"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="42.380%" alt=""></picture>
 
-2nd year Artificial Intelligence System Engineering student
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-###  Tech Stack
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-</p>
+<a href="https://github.com/qdemchik/PostCode_Challenge2.0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-postcode-challenge2-0-dark.svg"><img src="assets/project-postcode-challenge2-0-light.svg" width="49%" alt="PostCode_Challenge2.0"></picture></a>&nbsp;<a href="https://github.com/qdemchik/data_structure_and_algorithms"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-data-structure-and-algorithms-dark.svg"><img src="assets/project-data-structure-and-algorithms-light.svg" width="49%" alt="data_structure_and_algorithms"></picture></a>
 
-###  Connect With Me
+<a href="https://github.com/qdemchik/MOBD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-mobd-dark.svg"><img src="assets/project-mobd-light.svg" width="49%" alt="MOBD"></picture></a>&nbsp;<a href="https://github.com/qdemchik/PP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pp-dark.svg"><img src="assets/project-pp-light.svg" width="49%" alt="PP"></picture></a>
 
-<p align="left">
-  <a href="mailto:a.ovchinnikova10@yandex.ru" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
-###  GitHub Stats
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=qdemchik&show_icons=true&theme=tokyonight&title_color=9ec6ff&icon_color=9ec6ff&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=qdemchik&layout=compact&theme=tokyonight&title_color=9ec6ff&icon_color=9ec6ff&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
-</p>
+<a href="https://github.com/qdemchik?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="All repositories"></picture></a>
 
-###  Contribution Graph
+<a href="https://metawka.github.io/expressive-profile/?from=qdemchik"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=qdemchik&bg_color=00000000&color=9ec6ff&line=9ec6ff&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
-</p>
-
-###  Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
-</p>
-
----
-<p align="center"><i>⭐️ From <a href="https://github.com/qdemchik">qdemchik</a></i></p>
+</div>
