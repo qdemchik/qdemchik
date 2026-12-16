@@ -79,6 +79,34 @@
           {
             "icon": "brand:supabase",
             "label": "Supabase"
+          },
+          {
+            "icon": "brand:streamlit",
+            "label": "Streamlit"
+          },
+          {
+            "icon": "api",
+            "label": "Rest Api"
+          },
+          {
+            "icon": "brand:nodedotjs",
+            "label": "Node.js"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:opencv",
+            "label": "OpenCV"
+          },
+          {
+            "icon": "brand:github",
+            "label": "GitHub"
+          },
+          {
+            "icon": "brand:git",
+            "label": "Git"
           }
         ]
       },
@@ -88,6 +116,10 @@
           {
             "icon": "abc",
             "label": "English B2"
+          },
+          {
+            "icon": "abc",
+            "label": "Russian Native"
           }
         ]
       }
