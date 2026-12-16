@@ -10,8 +10,6 @@
 
 <a href="https://github.com/Nedoeastetic/Vlom"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-vlom-dark.svg"><img src="assets/project-vlom-light.svg" width="49%" alt="Vlom"></picture></a>&nbsp;<a href="https://github.com/Nedoeastetic/Prostranstvo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-prostranstvo-dark.svg"><img src="assets/project-prostranstvo-light.svg" width="49%" alt="Prostranstvo"></picture></a>
 
-<a href="https://github.com/qdemchik/PostCode_Challenge2.0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-postcode-challenge2-0-dark.svg"><img src="assets/project-postcode-challenge2-0-light.svg" width="49%" alt="PostCode_Challenge2.0"></picture></a>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>

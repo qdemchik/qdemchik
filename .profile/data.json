@@ -1,8 +1,8 @@
 {
- "key": "7b24b8cf",
+ "key": "dfdc5570",
  "stars": 1,
  "contributions": 81,
- "repos": 11,
+ "repos": 10,
  "followers": 1,
  "languages": [
   [
@@ -11,11 +11,11 @@
   ],
   [
    "TypeScript",
-   595229
+   438231
   ],
   [
    "HTML",
-   164016
+   163053
   ],
   [
    "Python",
@@ -23,11 +23,11 @@
   ],
   [
    "JavaScript",
-   113061
+   112753
   ],
   [
    "CSS",
-   34155
+   33537
   ]
  ],
  "days": [
@@ -122,7 +122,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 2,
     "day": 16,
     "today": true
    },
@@ -153,15 +153,6 @@
    "stars": 0,
    "language": "TypeScript",
    "topics": []
-  },
-  {
-   "name": "PostCode_Challenge2.0",
-   "url": "https://github.com/qdemchik/PostCode_Challenge2.0",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": "TypeScript",
-   "topics": []
   }
  ],
  "all": [
@@ -181,15 +172,6 @@
    "fork": false,
    "stars": 0,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "PP",
-   "url": "https://github.com/qdemchik/PP",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
    "topics": []
   },
   {
