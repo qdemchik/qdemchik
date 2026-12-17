@@ -1,5 +1,5 @@
 {
- "key": "dfdc5570",
+ "key": "5e3c80b1",
  "stars": 1,
  "contributions": 81,
  "repos": 10,
@@ -124,9 +124,13 @@
    {
     "c": 2,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
