@@ -1,5 +1,5 @@
 {
- "key": "ecbc960f",
+ "key": "6b1cc150",
  "stars": 1,
  "contributions": 81,
  "repos": 10,
@@ -109,9 +109,13 @@
    {
     "c": 0,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
